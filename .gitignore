@@ -1,0 +1,43 @@
+# Rust / Cargo
+/target/
+**/target/
+debug/
+release/
+*.rlib
+*.prof*
+*.pdb
+
+# Keep Cargo.lock for reproducible app builds (binary + lib crate)
+
+# UtahClaw brain files (local state; never commit user memory)
+*.utah
+!*.utah.example
+
+# Backups & editor cruft
+**/*.rs.bk
+*.swp
+*.swo
+*~
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE — remove `.vscode/` from this list if you commit shared workspace settings
+.idea/
+.vscode/
+
+# Logs & diagnostics
+*.log
+perf.data
+perf.data.old
+
+# fuzz (if added later)
+corpus/
+artifacts/
